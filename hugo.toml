@@ -1,0 +1,3 @@
+baseURL = 'https://potter1203.github.io/'
+locale = 'zh-cn'
+theme = ['PaperMod']
