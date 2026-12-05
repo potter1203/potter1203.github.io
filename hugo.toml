@@ -1,5 +1,6 @@
 baseURL = 'https://potter1203.github.io/'
 locale = 'zh-cn'
+theme = ['PaperMod']
 [menus]
   [[menus.main]]
     name = 'Archives'
@@ -9,6 +10,5 @@ locale = 'zh-cn'
     name = 'Search'
     pageRef = '/search'
     weight = 20
-theme = ['PaperMod']
 [outputs]
   home = ['html', 'rss', 'json']
