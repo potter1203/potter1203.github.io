@@ -3,12 +3,16 @@ locale = 'zh-cn'
 theme = ['PaperMod']
 [menus]
   [[menus.main]]
+    name = 'Home'
+    pageRef = '/'
+    weight = 10
+  [[menus.main]]
     name = 'Archives'
     pageRef = '/archives'
-    weight = 10
+    weight = 20
   [[menus.main]]
     name = 'Search'
     pageRef = '/search'
-    weight = 20
+    weight = 30
 [outputs]
   home = ['html', 'rss', 'json']
