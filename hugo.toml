@@ -1,6 +1,7 @@
 baseURL = 'https://potter1203.github.io/'
 locale = 'zh-cn'
 theme = ['PaperMod']
+title = 'Potter1203'
 [menus]
   [[menus.main]]
     name = 'Home'
