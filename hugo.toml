@@ -9,6 +9,6 @@ locale = 'zh-cn'
     name = 'Search'
     pageRef = '/search'
     weight = 20
+theme = ['PaperMod']
 [outputs]
   home = ['html', 'rss', 'json']
-theme = ['PaperMod']
