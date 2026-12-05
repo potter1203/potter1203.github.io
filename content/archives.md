@@ -1,6 +1,6 @@
 +++
 layout = 'archives'
 summary = 'archives'
-title = 'Archive'
+title = 'Archives'
 url = 'archives'
 +++
