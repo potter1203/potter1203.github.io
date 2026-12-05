@@ -1,3 +1,14 @@
 baseURL = 'https://potter1203.github.io/'
 locale = 'zh-cn'
+[menus]
+  [[menus.main]]
+    name = 'Archives'
+    pageRef = '/archives'
+    weight = 10
+  [[menus.main]]
+    name = 'Search'
+    pageRef = '/search'
+    weight = 20
+[outputs]
+  home = ['html', 'rss', 'json']
 theme = ['PaperMod']
